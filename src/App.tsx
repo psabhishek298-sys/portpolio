@@ -13,6 +13,7 @@ import Projects from "./components/Projects";
 import Cybersecurity from "./components/Cybersecurity";
 import Contact from "./components/Contact";
 import CustomCursor from "./components/CustomCursor";
+import DotGrid from "./components/DotGrid";
 
 export default function App() {
   const [darkMode, setDarkMode] = useState<boolean>(() => {
@@ -42,6 +43,19 @@ export default function App() {
       
       {/* Decorative Cyber Grid Background Layer */}
       <div className="pointer-events-none absolute inset-0 cyber-grid opacity-80 z-0" aria-hidden="true" />
+
+      {/* Interactive DotGrid Background Layer */}
+      <div className="fixed inset-0 z-0 pointer-events-none">
+        <DotGrid
+          dotSize={5}
+          gap={28}
+          baseColor={darkMode ? "#1a1a24" : "#e5e5e5"}
+          activeColor="#10b981"
+          proximity={150}
+          shockRadius={200}
+          shockStrength={5}
+        />
+      </div>
 
       {/* Custom cursor */}
       <CustomCursor />

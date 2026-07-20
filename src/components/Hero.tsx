@@ -6,6 +6,7 @@
 import { motion } from "motion/react";
 import { Github, Linkedin, Instagram, ArrowRight } from "lucide-react";
 
+
 export default function Hero() {
   return (
     <section
@@ -161,6 +162,7 @@ export default function Hero() {
               transition={{ delay: 0.2 }}
             >
               <span className="animate-pulse font-bold" aria-hidden="true">&gt;</span>
+
               <span className="border-r-2 border-emerald-500 pr-1 cursor-blink">
                 Founder of Truquen | Full Stack Developer | Cybersecurity Enthusiast
               </span>
