@@ -51,7 +51,7 @@ export default function Hero() {
           <p className="flex items-center gap-1.5 font-mono text-[11px] font-medium text-emerald-400 mt-0.5">
             <span className="animate-pulse font-bold" aria-hidden="true">&gt;</span>
             <span className="border-r-2 border-emerald-500 pr-1 cursor-blink leading-relaxed">
-              Founder of Truquen | Full Stack Developer | Cybersecurity Enthusiast
+              Founder of Truquen | Full Stack Developer | Ethical hacker
             </span>
           </p>
         </motion.div>
@@ -164,7 +164,7 @@ export default function Hero() {
               <span className="animate-pulse font-bold" aria-hidden="true">&gt;</span>
 
               <span className="border-r-2 border-emerald-500 pr-1 cursor-blink">
-                Founder of Truquen | Full Stack Developer | Cybersecurity Enthusiast
+                Founder of Truquen | Full Stack Developer | Ethical hacker
               </span>
             </motion.p>
           </div>
@@ -182,7 +182,7 @@ export default function Hero() {
                 <code className="text-blue-600 dark:text-emerald-400">const</code>{" "}
                 <code className="text-indigo-600 dark:text-indigo-300">profile</code> = {"{"}
                 {"\n"}  name : <code className="text-yellow-600 dark:text-amber-200">"Abhishek P S"</code>,
-                {"\n"}  role : <code className="text-yellow-600 dark:text-amber-200">"Web Developer & Cybersecurity Enthusiast"</code>,
+                {"\n"}  role : <code className="text-yellow-600 dark:text-amber-200">"Full Stack Developer, App Developer & Ethical hacking "</code>,
                 {"\n"}  college : <code className="text-yellow-600 dark:text-amber-200">"Sree Gokulam Arts & Science College, Balussery"</code>,
                 {"\n"}  education : <code className="text-yellow-600 dark:text-amber-200">"BCA — University of Calicut"</code>,
                 {"\n"}  location : <code className="text-yellow-600 dark:text-amber-200">"Kozhikode, Kerala, India"</code>,

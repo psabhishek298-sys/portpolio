@@ -28,7 +28,7 @@ export default function Timeline() {
       title: "Started Cybersecurity Learning",
       role: "Network Reconnaissance & Hacking Fundamentals",
       description: "Explored security fields. Mastered standard system scanning procedures, web penetration frameworks (OWASP Top 10), command automation scripts, and network traffic sniffing using Kali Linux.",
-      technologies: ["Linux OS", "Nmap", "Wireshark", "Web Application Security", "Ethical Hacking"]
+      technologies: ["Linux OS", "Nmap", "Wireshark", "Web Application Security", "Ethical hacker"]
     },
     {
       year: "2025",
