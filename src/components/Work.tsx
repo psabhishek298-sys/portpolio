@@ -32,6 +32,20 @@ export default function Work() {
       ],
       tech: ["React", "TypeScript", "Tailwind CSS", "Supabase","Firebase"],
     },
+     {
+      id: "freelance",
+      role: "Tangled",
+      company: "Tangled",
+      duration: "2026 - Present",
+      description: "Tangled is a modern handcrafted crochet marketplace and portfolio platform built to showcase premium handmade creations while providing a seamless shopping experience. The platform allows customers to explore beautifully crafted crochet products, place orders, and connect with the brand. An integrated admin dashboard enables efficient management of products, categories, orders, and website content through a secure and user-friendly interface.",
+      achievements: [
+        "Designed and developed a complete e-commerce platform for handcrafted crochet products",
+        "Built a secure admin dashboard with authentication and full product management.",
+        "Implemented category management, image uploads, and responsive product catalog.",
+        "Created a premium, mobile-friendly UI focused on enhancing customer experience",
+      ],
+      tech: ["React", "TypeScript", "Tailwind CSS", "Supabase","Firebase"],
+    },
     
   ];
 
